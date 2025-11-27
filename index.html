@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>被服取り扱い診断</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+        #menu-area, #question-area, #result-area {
+            margin-top: 20px;
+        }
+        #question-area, #result-area {
+            display: none;
+            scroll-margin-top: 80px; /* ヘッダーが被らないように */
+        }
+        #result-image {
+            max-width: 200px;
+            margin-top: 10px;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            font-size: 16px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="background">
+    <div class="bubble" style="width:80px; height:80px; top:20%; left:10%; background:#ffcccb;"></div>
+    <div class="bubble" style="width:100px; height:100px; top:50%; left:30%; background:#cce7ff;"></div>
+    <div class="bubble" style="width:60px; height:60px; top:70%; left:70%; background:#d1ffd6;"></div>
+    <div class="bubble" style="width:120px; height:120px; top:10%; left:80%; background:#fff0b3;"></div>
+</div>
+
+
+<div class="container">
+    <h1>被服取り扱い診断</h1>
+
+ 
+</div>
+
+<div id="menu-area">
+        <h2>何を調べますか？</h2>
+        <button onclick="startWash()">洗濯のしかた</button>
+        <button onclick="startDry()">自然乾燥のしかた</button>
+        <button onclick="startBleach()">漂白のしかた</button>
+        <button onclick="startTumble()">タンブル乾燥のしかた</button>
+        <button onclick="startIron()">アイロンのしかた</button>
+        <button onclick="startDryClean()">ドライクリーニングのしかた</button>
+        <button onclick="startWetClean()">ウェットクリーニングのしかた</button>
+    </div>
+</div>
+    
+<div id="question-area">
+        <h2 id="question-text"></h2>
+        <div id="answer-area"></div>
+    </div>
+
+
+
+
+    
+
+<div id="result-area" style="display:none; margin-top:20px;">
+    <p id="result-text"></p>
+    <img id="result-image" src="" alt="診断結果" style="max-width:200px;">
+    <br>
+    <button id="next-dry" style="display:none;">乾燥診断へ進む</button>
+    <button onclick="restart()">もう一度診断する</button>
+</div>
+</div>
+<script src="script.js"></script> <!-- JSを正しく読み込む -->
+</body>
